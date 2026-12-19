@@ -1,0 +1,6 @@
+{
+  "name": "TraceGate TCP Proxy",
+  "description": "High-performance C11 epoll TCP proxy with live observability, HDR latency histograms, P2C-EWMA load balancing, CUSUM anomaly detection, and interactive control console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
