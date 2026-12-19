@@ -15,7 +15,7 @@ const REQUIREMENTS = [
   },
   {
     req: 'Line-by-Line Understandability',
-    detail: 'Clean modular C files with inline rationale comments + Arabic/English Viva Guide in proxy/docs/VIVA_GUIDE_AR.md.',
+    detail: 'Clean modular C files with inline rationale comments across proxy/src/.',
     status: 'Verified',
   },
   {

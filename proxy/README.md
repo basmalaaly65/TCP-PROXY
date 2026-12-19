@@ -27,8 +27,7 @@ proxy/
 ├── benchmarks/
 │   └── bench_proxy.c         # Tail-latency & HDR throughput benchmark
 └── docs/
-    ├── REPORT_OUTLINE.md     # Maps cleanly to all required PDF report sections
-    └── VIVA_GUIDE_AR.md      # Line-by-line & logic defense guide in Arabic + English terms
+    └── REPORT_OUTLINE.md     # Report structure aligned with project requirements
 ```
 
 ## Build, Test & Benchmark

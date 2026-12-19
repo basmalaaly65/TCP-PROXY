@@ -28,7 +28,7 @@ const NAV_ITEMS: { id: NavTab; label: string; icon: typeof Activity }[] = [
   { id: 'traffic', label: 'Traffic & Faults', icon: SlidersHorizontal },
   { id: 'algorithms', label: 'Algorithms', icon: Cpu },
   { id: 'tests', label: 'Tests & Verify', icon: CheckSquare },
-  { id: 'code', label: 'Code & Viva', icon: FileCode2 },
+  { id: 'code', label: 'Source Code', icon: FileCode2 },
   { id: 'report', label: 'Report', icon: FileText },
   { id: 'presentation', label: 'Presentation', icon: Presentation },
 ];
@@ -38,7 +38,7 @@ const VIEW_TITLES: Record<NavTab, string> = {
   traffic: 'Traffic & Faults',
   algorithms: 'Algorithms',
   tests: 'Tests & Verification',
-  code: 'Code & Viva Guide',
+  code: 'Source Code',
   report: 'Technical Report',
   presentation: 'Presentation Deck',
 };

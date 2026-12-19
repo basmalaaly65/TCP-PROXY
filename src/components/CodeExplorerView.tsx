@@ -9,7 +9,7 @@ interface RepoFileContent {
 
 export function CodeExplorerView() {
   const [files, setFiles] = useState<string[]>([]);
-  const [selected, setSelected] = useState<string>('docs/VIVA_GUIDE_AR.md');
+  const [selected, setSelected] = useState<string>('src/proxy.c');
   const [fileData, setFileData] = useState<RepoFileContent | null>(null);
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -21,7 +21,7 @@ export function CodeExplorerView() {
       .then((r) => r.json())
       .then((d: { files: string[] }) => {
         setFiles(d.files || []);
-        if (d.files && d.files.length > 0 && !d.files.includes('docs/VIVA_GUIDE_AR.md')) {
+        if (d.files && d.files.length > 0 && !d.files.includes('src/proxy.c')) {
           setSelected(d.files[0]);
         }
       });
@@ -67,7 +67,6 @@ export function CodeExplorerView() {
     }
   };
 
-  const isArabicDoc = selected.endsWith('_AR.md');
   const isDoc = selected.endsWith('.md');
 
   return (
@@ -140,7 +139,7 @@ export function CodeExplorerView() {
             <div className="font-mono text-xs font-semibold text-ink truncate">proxy/{selected}</div>
             {fileData && (
               <div className="text-[11px] text-ink-muted tabular-nums mt-0.5">
-                {fileData.lines} lines {isArabicDoc ? '· Arabic + English Viva Guide' : ''}
+                {fileData.lines} lines
               </div>
             )}
           </div>
@@ -160,10 +159,8 @@ export function CodeExplorerView() {
           <div className="p-8 text-xs text-ink-muted">Select a file from the left panel to inspect.</div>
         ) : isDoc ? (
           <pre
-            dir={isArabicDoc ? 'rtl' : 'ltr'}
-            className={`p-5 text-sm leading-7 whitespace-pre-wrap break-words bg-surface text-ink max-h-[620px] overflow-y-auto ${
-              isArabicDoc ? 'text-right font-sans' : 'font-mono text-xs leading-6'
-            }`}
+            dir="ltr"
+            className="p-5 whitespace-pre-wrap break-words bg-surface text-ink max-h-[620px] overflow-y-auto font-mono text-xs leading-6"
           >
             {fileData.content}
           </pre>

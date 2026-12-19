@@ -680,7 +680,7 @@ tailwind.config = {
         <div>
           <h2 className="text-sm font-semibold text-ink">Presentation Deck (14 Slides · 16:9 English)</h2>
           <p className="text-xs text-ink-muted mt-0.5">
-            Use arrow keys or Space to navigate · Toggle Speaker Notes · Print landscape to PDF for Sunday&apos;s defense.
+            Use arrow keys or Space to navigate · Toggle Speaker Notes · Print landscape to PDF or download standalone HTML.
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2 shrink-0">
